@@ -5,10 +5,10 @@
 Interactive sales dashboard built with Power BI, analyzing revenue, costs, profit margin, and performance across countries and customer segments.
 
 This project was developed as part of a structured Power BI training program (Empowerdata / Zakidata), applying end-to-end BI skills: data modeling, DAX measures, KPI design, and interactive visualization.
-
+h
 ## Dashboard Preview
 
-![XSales Dashboard](Captura%20de%20pantalla%202026-06-13%20185...) 
+![XSales Dashboard](Captura%20de%20pantalla%202026-06-13%20185311.png)
 
 ## Key Metrics Tracked
 
